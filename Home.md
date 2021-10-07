@@ -160,19 +160,33 @@ Untuk mengatur mengenai tentang Cost dan Point akan dilakukan didalam GameManage
 &emsp;<b>5.1 Server</b><br>
 <table>
 <tr>
-<td>Item</td>
+<th>Item</th>
+<th>Value</th>
+<th>Note</th>
+</tr>
+
+<tr>
 <td>Host IP</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
 <td>Domain name</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
 <td>Username</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
 <td>Password</td>
-</tr>
-
-<tr>
-<td>Value</td>
-</tr>
-
-<tr>
-<td>Note</td>
+<td></td>
+<td></td>
 </tr>
 
 
